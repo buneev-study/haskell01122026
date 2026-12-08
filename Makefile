@@ -1,6 +1,6 @@
 GHC ?= ghc
 GHCFLAGS ?= -Wall -O2
-UTILS = Part1Write Part1Read
+UTILS = Part1Write Part1Read Part2Write Part2Read
 
 .PHONY: all test clean
 
