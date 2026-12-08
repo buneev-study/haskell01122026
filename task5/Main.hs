@@ -10,7 +10,7 @@ main = do
   file <- case args of
     [] -> pure "person_kv.txt"
     [f] -> pure f
-    _ -> die "Usage: Part2Write [file]"
+    _ -> die "Usage: main [file]"
   writeFile file $ unlines
     [ "name = " ++ show (name p1),
       "age = " ++ show (age p1),

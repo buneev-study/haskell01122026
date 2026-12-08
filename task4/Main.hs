@@ -10,7 +10,7 @@ main = do
   file <- case args of
     [] -> pure "person.txt"
     [f] -> pure f
-    _ -> die "Usage: Part1Read [file]"
+    _ -> die "Usage: main [file]"
   contents <- readFile file
   let p2 = read contents :: Person
   print p2

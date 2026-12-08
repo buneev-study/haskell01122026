@@ -10,13 +10,72 @@ permissions:
   contents: read
 
 jobs:
-  test:
-    name: Person IO - Build and Round-Trip Tests
+  task1:
+    name: Task 1 - Person Type
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: task1
     steps:
       - uses: actions/checkout@v4
       - uses: haskell-actions/setup@v2
         with:
           ghc-version: '9.4.8'
-      - run: chmod +x test.sh run_tests.sh
+      - run: chmod +x test.sh
+      - run: ./test.sh
+
+  task2:
+    name: Task 2 - Value p1
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: task2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: '9.4.8'
+      - run: chmod +x test.sh
+      - run: ./test.sh
+
+  task3:
+    name: Task 3 - Write p1 via show
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: task3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: '9.4.8'
+      - run: chmod +x test.sh
+      - run: ./test.sh
+
+  task4:
+    name: Task 4 - Read p2 via read
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: task4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: '9.4.8'
+      - run: chmod +x test.sh
+      - run: ./test.sh
+
+  task5:
+    name: Task 5 - Key = Value Format
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: task5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: haskell-actions/setup@v2
+        with:
+          ghc-version: '9.4.8'
+      - run: chmod +x test.sh
       - run: ./test.sh

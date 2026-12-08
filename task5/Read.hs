@@ -14,7 +14,7 @@ main = do
   file <- case args of
     [] -> pure "person_kv.txt"
     [f] -> pure f
-    _ -> die "Usage: Part2Read [file]"
+    _ -> die "Usage: read [file]"
   contents <- readFile file
   let kvs = mapMaybe parseLine (lines contents)
   p2 <- either die pure (readPerson kvs)

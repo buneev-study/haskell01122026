@@ -10,6 +10,6 @@ main = do
   file <- case args of
     [] -> pure "person.txt"
     [f] -> pure f
-    _ -> die "Usage: Part1Write [file]"
+    _ -> die "Usage: main [file]"
   writeFile file (show p1 ++ "\n")
   putStrLn ("Written: " ++ file)
